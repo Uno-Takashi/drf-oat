@@ -1,0 +1,21 @@
+/* The names of the frame (frame.css) for the colours of Oat, and where it meets the markup of REST framework. */
+:root {
+    --dr-page: var(--background);
+    --dr-page-login: light-dark(var(--faint), var(--background));
+    --dr-surface: var(--card);
+    --dr-text: var(--foreground);
+    --dr-muted: var(--muted-foreground);
+    --dr-border: var(--border);
+    --dr-hover: var(--accent);
+    --dr-code: var(--faint);
+    --dr-link: var(--primary);
+    --dr-primary: var(--primary);
+    --dr-accent: var(--ring);
+    --dr-danger: var(--danger);
+    --dr-radius: var(--radius-medium);
+    --dr-font: var(--font-sans);
+    --dr-mono: var(--font-mono);
+}
+.-login-error {
+    color: color-mix(in srgb, var(--danger), var(--foreground) 15%);
+}

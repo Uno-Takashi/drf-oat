@@ -1,0 +1,59 @@
+{
+  "stylesheet": "@knadh/oat/oat.min.css",
+  "root": {
+    "light": "style=\"color-scheme: light\"",
+    "dark": "style=\"color-scheme: dark\""
+  },
+  "samples": {
+    "primary button": {
+      "html": "<button data-sample>POST</button>",
+      "state": "list",
+      "ours": ".form-actions .btn-primary"
+    },
+    "outline button": {
+      "html": "<button class=\"outline\" data-sample>Search</button>",
+      "state": "list-filters",
+      "ours": "#filtersModal .input-group .btn"
+    },
+    "destructive button": {
+      "html": "<button data-variant=\"danger\" data-sample>Delete</button>",
+      "state": "detail",
+      "ours": ".btn-danger"
+    },
+    "input": {
+      "html": "<input type=\"text\" data-sample>",
+      "state": "list",
+      "ours": "input[name=title]"
+    },
+    "invalid input": {
+      "html": "<input type=\"text\" aria-invalid=\"true\" data-sample>",
+      "state": "fields-error",
+      "ours": "input[name=password]"
+    },
+    "select": {
+      "html": "<select data-sample><option>A</option></select>",
+      "state": "list",
+      "ours": "select[name=binding]"
+    },
+    "textarea": {
+      "html": "<textarea data-sample></textarea>",
+      "state": "list",
+      "ours": "textarea[name=summary]"
+    },
+    "checkbox": {
+      "html": "<input type=\"checkbox\" checked data-sample>",
+      "state": "detail",
+      "ours": "input[name=in_stock]"
+    },
+    "label": {
+      "html": "<label data-sample>Title</label>",
+      "state": "list",
+      "ours": "label"
+    },
+    "table": {
+      "html": "<table><tbody><tr><td data-sample>1</td></tr></tbody></table>",
+      "state": "admin-list",
+      "ours": "td"
+    }
+  }
+}
