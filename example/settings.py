@@ -43,6 +43,7 @@ DATABASES = {
     "default": {
         "ENGINE": "django.db.backends.sqlite3",
         "NAME": BASE_DIR / "db.sqlite3",
+        "OPTIONS": {"transaction_mode": "IMMEDIATE"},
         "TEST": {"NAME": Path(gettempdir()) / f"drf_oat-{os.getpid()}.sqlite3"},
     }
 }

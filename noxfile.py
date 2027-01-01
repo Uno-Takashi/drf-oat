@@ -97,6 +97,7 @@ def e2e(session: nox.Session, versions: str, browser: str) -> None:
     oldest, newest = (RELEASES[0][1], RELEASES[0][0]), (MATRIX[-2][0], "")
     django, release = oldest if versions == "oldest" else newest
     install(session, "test", "e2e", django=django, release=release)
+    session.install("tzdata")
     session.run("playwright", "install", "--only-shell", browser)
     workers = ["-n", "auto", "--maxprocesses", "4", "--dist", "load"]
     session.run("pytest", "tests/e2e", *workers, *session.posargs, env={"E2E_BROWSER": browser})
