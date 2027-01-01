@@ -1,0 +1,16 @@
+{
+  "name": "drf-oat-frontend",
+  "private": true,
+  "type": "module",
+  "description": "Builds the assets that ship inside the Python package.",
+  "scripts": {
+    "build": "node build.mjs",
+    "check": "node build.mjs --check"
+  },
+  "devDependencies": {
+    "@knadh/oat": "1.1.1",
+    "lightningcss": "1.33.0",
+    "postcss": "8.5.35",
+    "postcss-selector-parser": "7.2.1"
+  }
+}

@@ -1,0 +1,15 @@
+{% extends "rest_framework/base.html" %}
+{% load drf_oat %}
+{% block style %}
+    {% include "drf_oat/head.html" %}
+    {% block bootstrap_theme %}{% endblock %}
+    {% if code_style %}<style>{{ code_style }}</style>{% endif %}
+{% endblock %}
+{% block branding %}
+    {% theme as theme %}
+    {% if theme.site_name or theme.logo %}
+        <a class="navbar-brand" href="{{ theme.home_url }}">{% include "drf_oat/name.html" %}</a>
+    {% else %}
+        {{ block.super }}
+    {% endif %}
+{% endblock %}
