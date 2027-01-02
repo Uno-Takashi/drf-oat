@@ -1,7 +1,7 @@
 # drf-oat
 
 [![CI](https://github.com/Uno-Takashi/drf-oat/actions/workflows/ci.yml/badge.svg)](https://github.com/Uno-Takashi/drf-oat/actions/workflows/ci.yml)
-[![Coverage](https://img.shields.io/endpoint?url=https%3A%2F%2Funo-takashi.github.io%2Fdrf-oat%2Fcoverage%2Fbadge.json)](https://uno-takashi.github.io/drf-oat/coverage/)
+[![Coverage](https://img.shields.io/endpoint?url=https%3A%2F%2Fdrf-oat.u-not.app%2Fcoverage%2Fbadge.json)](https://drf-oat.u-not.app/coverage/)
 [![PyPI](https://img.shields.io/pypi/v/drf-oat)](https://pypi.org/project/drf-oat/)
 
 The [browsable API](https://www.django-rest-framework.org/topics/browsable-api/) of Django REST framework in the design
@@ -16,7 +16,7 @@ of [Oat UI](https://oat.ink): lists, details, forms, filters, pages, the sign-in
 - **Tested** in Chromium, Firefox and WebKit: the contrast on all pages, the menus, tabs and boxes, and the look of the
   parts against Oat UI itself.
 
-[Look at all pages in the preview](https://uno-takashi.github.io/drf-oat/).
+[Look at all pages in the preview](https://drf-oat.u-not.app/).
 
 ## Installation
 
