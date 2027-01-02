@@ -38,7 +38,7 @@ classifiers = [
 
 [project.urls]
 Documentation = "https://github.com/Uno-Takashi/drf-oat/tree/main/docs"
-Preview = "https://uno-takashi.github.io/drf-oat/"
+Preview = "https://drf-oat.u-not.app/"
 Changelog = "https://github.com/Uno-Takashi/drf-oat/blob/main/CHANGELOG.md"
 Source = "https://github.com/Uno-Takashi/drf-oat"
 Issues = "https://github.com/Uno-Takashi/drf-oat/issues"
